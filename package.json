@@ -1,0 +1,25 @@
+{
+  "name": "mahesh-dondeti-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website for Mahesh Dondeti - Integration Architect & AI Specialist",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "portfolio",
+    "integration",
+    "MuleSoft",
+    "Oracle Integration Cloud",
+    "AI",
+    "architecture",
+    "cloud"
+  ],
+  "author": "Mahesh Dondeti",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mdondetimss/maheshdondeti"
+  }
+}

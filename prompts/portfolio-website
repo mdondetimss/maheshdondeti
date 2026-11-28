@@ -1,0 +1,86 @@
+# Build a Modern 3D Personal Portfolio Website
+
+Create a stunning, premium, interactive **3D portfolio website** using HTML5, CSS3, and JavaScript, designed for deployment on **Vercel through GitHub**.
+
+## Personal Branding
+Position me as a **Senior Integration Architect | Cloud Integration Specialist | Technical Leader**, with 15+ years of experience in enterprise integration, cloud technologies, API architecture, and intelligent automation.
+
+## Primary Technical Skills (Must Be Highlighted)
+- **MuleSoft** – API-led connectivity, Anypoint Platform, API management, integration architecture, enterprise integrations.
+- **Oracle Integration Cloud (OIC)** – Oracle Fusion integrations, ERP automation, REST/SOAP integrations, orchestration and enterprise workflows.
+- **Cloud & Integration Architecture** – Azure, cloud integration, scalable enterprise architecture, API strategy.
+- GEN AI, AI Agents and Intelligent Automation.
+-IBM SOA, BPM, BPEL, WebSphere and enterprise middleware.
+
+## Website Design
+Build a visually impressive, futuristic 3D portfolio with:
+
+- Dark premium theme with modern gradients, glassmorphism and subtle neon accents.
+- Interactive 3D elements and animations using Three.js where appropriate.
+- Smooth scrolling, scroll-triggered animations and interactive hover effects.
+- Responsive design for desktop, laptop, tablet and mobile.
+- Clean, professional, enterprise-level design that attracts recruiters, technology leaders and clients.
+
+## Website Sections
+
+1. **Hero Section**
+   - Name and professional title.
+   - Headline: Senior Integration Architect | MuleSoft | Oracle Integration Cloud | Cloud & AI.
+   - Animated 3D cloud, API network or integration ecosystem.
+   - Call-to-action buttons: View Projects, Explore Skills, Contact Me.
+
+2. **About Me**
+   - 15+ years of enterprise IT experience.
+   - Integration architecture, technical leadership and solution design.
+   - Enterprise transformation and scalable integration solutions.
+
+3. **Technical Expertise**
+   - Visually showcase MuleSoft, OIC, Azure, APIs, IBM SOA, Oracle Fusion, AI and Automation.
+   - Use interactive 3D cards, icons and skill visualization.
+   - Give MuleSoft and OIC the highest visual priority.
+
+4. **Experience & Career Journey**
+   - Interactive animated timeline showcasing my professional journey, technical evolution and leadership experience.
+
+5. **Featured Projects**
+   - MuleSoft enterprise integration projects.
+   - Oracle Integration Cloud and Oracle Fusion ERP integrations.
+   - Cloud integration and API architecture.
+   - Automation solutions using Playwright and Tosca.
+   - AI and intelligent automation initiatives.
+
+6. **Architecture & Solutions**
+   - Showcase integration architecture diagrams and enterprise solution patterns.
+   - API-led architecture, cloud integration, Oracle ERP and system-to-system workflows.
+
+7. **Certifications & Achievements**
+   - Certifications, leadership achievements, project outcomes and technical accomplishments.
+
+8. **Contact Section**
+   - LinkedIn.
+   - Email.
+   - GitHub.
+   - Professional contact CTA.
+
+## Technical Requirements
+- HTML, CSS and JavaScript.
+- Use Three.js for 3D visuals where beneficial.
+- Clean, modular, maintainable and reusable code.
+- SEO-friendly structure and metadata.
+- Performance optimized and lightweight.
+- Responsive mobile-first layout.
+- GitHub-ready project structure.
+- Vercel deployment compatible.
+- Include README.md with setup, GitHub and Vercel deployment instructions.
+- No backend required initially.
+
+## Design Inspiration
+Create a portfolio that feels like a combination of:
+- A futuristic cloud integration command center.
+- A premium technology architect portfolio.
+- A 3D interactive digital experience.
+- A modern enterprise technology showcase.
+
+The website should feel unique, premium, technically impressive and professionally credible — not like a generic portfolio template.
+
+Generate the complete working source code, project structure, assets requirements and deployment instructions. Make MuleSoft, Oracle Integration Cloud and Cloud Architecture the central focus of the portfolio.
