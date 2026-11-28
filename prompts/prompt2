@@ -1,0 +1,193 @@
+# Build a Stunning 3D Professional Portfolio Website from Scratch
+
+Act as a world-class UI/UX designer, creative frontend developer, and personal branding expert. Completely delete and replace my existing portfolio website. Do not reuse the existing design, layout, UI components, or styling. Start fresh and build a stunning, modern, minimal, premium-looking 3D portfolio website that attracts recruiters, hiring managers, clients, architects, and technology leaders.
+
+## Objective
+
+Create a professional personal portfolio website that showcases my 15+ years of experience in Enterprise Integration, Cloud Integration, API Architecture, Technical Leadership, and Automation.
+
+The website should make a strong first impression within the first 5 seconds. It should communicate technical expertise, leadership, enterprise experience, and credibility.
+
+## My Professional Profile
+
+- 15+ years of IT experience.
+- Senior Integration Architect / Cloud Integration Specialist.
+- MuleSoft expertise – API-led connectivity, integration architecture, enterprise integrations, Anypoint Platform.
+- Oracle Integration Cloud (OIC) – Oracle Fusion ERP integrations, Finance, Manufacturing, SCM and automation.
+- IBM SOA, BPM, BPEL, WESB and enterprise middleware.
+- Microsoft Azure Cloud and cloud integration.
+- API design, integration strategy, enterprise architecture and solution design.
+- Playwright, Tosca, Python and test automation.
+- AI, AI agents and intelligent automation.
+- Technical leadership, mentoring, team management, delivery ownership and stakeholder management.
+
+## Design Vision
+
+Create an elegant, dark-themed, premium 3D portfolio with:
+
+- Deep black / charcoal background.
+- Subtle electric blue, cyan or violet accents.
+- Modern typography with clean spacing.
+- Sophisticated 3D elements with subtle animations.
+- Floating technology elements or abstract integration nodes.
+- Smooth scrolling and premium transition effects.
+- Interactive elements without excessive animations.
+- Minimal, elegant and professional UI.
+- Responsive design for desktop, tablet and mobile.
+- A portfolio that looks like it was designed by an experienced designer, not a generic AI-generated template.
+
+Do not make the website cluttered. Avoid excessive neon, distracting animations, huge text, unnecessary cards, generic templates or childish 3D graphics.
+
+## Website Sections
+
+### 1. Hero Section
+
+Create a powerful landing page with:
+
+Mahesh Dondeti
+
+Cloud Integration Specialist | Gen AI specialist
+
+"Connecting Enterprise Systems. Architecting Scalable Cloud Solutions."
+
+Brief description highlighting 15+ years of experience in building enterprise integration solutions across MuleSoft, Oracle Integration Cloud, IBM middleware and Azure.
+
+Include professional CTA buttons:
+
+- Explore My Work
+- Download Resume
+- Connect on LinkedIn
+
+Add an elegant 3D visual representing enterprise integration architecture, interconnected systems, APIs, cloud platforms or floating technology nodes.
+
+### 2. About Me
+
+Create a concise, professional About section explaining my experience in:
+
+- Enterprise integration architecture.
+- API-led connectivity and API management.
+- Cloud transformation and enterprise modernization.
+- Oracle Fusion ERP integration.
+- MuleSoft and OIC architecture.
+- Technical leadership and delivery.
+- Automation and AI-driven solutions.
+
+The tone should be confident, professional and authentic.
+
+### 3. Core Expertise
+
+Visually highlight my primary skills with premium interactive elements.
+
+- MuleSoft & Anypoint Platform
+- Oracle Integration Cloud (OIC)
+- API Architecture & Management
+- Azure Cloud & Integration
+- Oracle Fusion ERP Integration
+- IBM SOA & Middleware
+- Playwright & Tosca Automation
+- Python & AI Automation
+- Enterprise Solution Architecture
+- Technical Leadership
+
+MuleSoft and Oracle Integration Cloud must be the two most prominent technologies.
+
+### 4. Architecture & Technology Showcase
+
+Create visually impressive interactive architecture showcases illustrating:
+
+- MuleSoft API-led architecture.
+- Oracle Integration Cloud architecture.
+- Oracle Fusion ERP integrations.
+- Azure cloud integration.
+- Enterprise application connectivity.
+
+Use interactive architecture diagrams or subtle 3D node-based visualizations.
+
+### 5. Featured Projects
+
+Showcase professional projects with a clean, premium project presentation.
+
+Include project categories:
+
+- Enterprise MuleSoft API Integrations.
+- Oracle Integration Cloud & Fusion ERP.
+- Manufacturing & Supply Chain Integrations.
+- API Modernization.
+- Enterprise Test Automation.
+- Cloud Integration Architecture.
+
+Each project should have a title, short description, technologies, business impact and architecture visual where appropriate.
+
+Use placeholders where actual project details are not provided. Do not invent confidential client information.
+
+### 6. Professional Experience
+
+Create a visually elegant professional timeline showcasing:
+
+- 15+ years of enterprise IT experience.
+- Integration development and architecture.
+- Technical leadership.
+- Enterprise middleware.
+- Cloud integration.
+- Automation and modernization.
+
+Keep it concise and impactful.
+
+### 7. Certifications & Technology Stack
+
+Create a clean section highlighting certifications, technologies, tools and platforms.
+
+Use professional technology logos wherever legally and technically appropriate.
+
+### 8. Leadership & Impact
+
+Highlight:
+
+- Technical team leadership.
+- Enterprise solution delivery.
+- Mentoring and knowledge sharing.
+- Architecture and technical decision-making.
+- Cross-team collaboration.
+- Automation and delivery improvements.
+
+### 9. Contact Section
+
+Create a premium, minimal contact section.
+
+Headline:
+
+"Let's Build Connected, Scalable Enterprise Solutions."
+
+Include:
+
+- LinkedIn.
+- Email.
+- Resume download.
+- Contact links.
+
+## Technical Requirements
+
+- Build using HTML, CSS and JavaScript, or the existing project framework if technically appropriate.
+- Use Three.js only where it adds meaningful visual value.
+- Keep animations smooth and optimized.
+- Ensure mobile responsiveness.
+- Ensure accessibility and SEO best practices.
+- Use reusable, maintainable components.
+- Optimize performance and loading speed.
+- Avoid unnecessary dependencies.
+- Use GitHub for source control.
+- Ensure the project is fully deployable on Vercel.
+- Include a README with setup and deployment instructions.
+
+## Important Instructions
+
+- Completely remove the old portfolio design and rebuild from scratch.
+- Do not simply modify the existing theme.
+- Think like a senior creative designer creating a portfolio for a Senior Integration Architect.
+- Make the design visually stunning but simple, elegant, professional and recruiter-friendly.
+- The website must look credible to enterprise hiring managers, recruiters, clients, CTOs, delivery managers and architecture leaders.
+- Prioritize professionalism, readability, credibility and strong personal branding over gimmicks.
+- Do not use generic AI-generated portfolio layouts.
+- Make the final website feel like a premium personal brand.
+
+First design the complete visual experience, then implement the website, test every section, optimize responsiveness and prepare it for GitHub and Vercel deployment.
